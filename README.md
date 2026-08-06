@@ -54,7 +54,7 @@ https://github.com/oubair777/NxtTrndz
 
 ```bash
 git clone https://github.com/oubair777/NxtTrndz.git
-cd NxtTrndz
+cd src
 npm install
 npm start
 ```
